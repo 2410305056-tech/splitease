@@ -2,6 +2,11 @@
 
 SplitEase is a modern roommate and group expense tracking dashboard that automatically computes per-person net balances and the minimum number of transfers needed to settle all open debts.
 
+## Live Deployments
+
+- **Live Frontend (Vercel):** [https://splitease-jade-five.vercel.app](https://splitease-jade-five.vercel.app)
+- **Live Backend (Render):** [https://splitease-ppei.onrender.com](https://splitease-ppei.onrender.com)
+
 ## Tech Stack
 
 - **Frontend:** React 18, Vite 6, Tailwind CSS 3, Lucide React icons
