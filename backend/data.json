@@ -1,0 +1,57 @@
+[
+  {
+    "id": "exp-101",
+    "title": "Trader Joe's Weekly Groceries",
+    "amount": 136.8,
+    "paidBy": "Alex",
+    "splitBetween": [
+      "Alex",
+      "Maya",
+      "Jordan",
+      "Sam"
+    ],
+    "settled": false,
+    "createdAt": "2026-11-28T18:30:00.000Z"
+  },
+  {
+    "id": "exp-102",
+    "title": "Fiber Internet & Wi-Fi Bill",
+    "amount": 84,
+    "paidBy": "Maya",
+    "splitBetween": [
+      "Alex",
+      "Maya",
+      "Jordan",
+      "Sam"
+    ],
+    "settled": false,
+    "createdAt": "2026-11-30T10:15:00.000Z"
+  },
+  {
+    "id": "exp-103",
+    "title": "Household Supplies & Paper Towels",
+    "amount": 42.5,
+    "paidBy": "Jordan",
+    "splitBetween": [
+      "Alex",
+      "Jordan",
+      "Sam"
+    ],
+    "settled": false,
+    "createdAt": "2026-12-01T14:45:00.000Z"
+  },
+  {
+    "id": "exp-104",
+    "title": "Friday Night Pizza & Drinks",
+    "amount": 64,
+    "paidBy": "Sam",
+    "splitBetween": [
+      "Alex",
+      "Maya",
+      "Jordan",
+      "Sam"
+    ],
+    "settled": true,
+    "createdAt": "2026-11-24T21:10:00.000Z"
+  }
+]
